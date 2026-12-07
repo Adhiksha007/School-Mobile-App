@@ -1,0 +1,5 @@
+nestjs
+typeorm
+pg
+class-validator
+class-transformer
